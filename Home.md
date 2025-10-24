@@ -1,1 +1,1 @@
-Welcome to the godot-platformer-v2 wiki!
+Welcome to the Godot-Platformer-v2 wiki!
